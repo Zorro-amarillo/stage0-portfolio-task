@@ -1,0 +1,31 @@
+@font-face {
+    font-family: 'Merriweather';
+    src: url("assets/fonts/Merriweather-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url("assets/fonts/Inter-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url("assets/fonts/Inter-Bold.ttf");
+    font-weight: 700;
+}
+
+body {
+    font-family: 'Inter';
+}
+TODO: 
+h1 {
+    font-family: 'Merriweather';
+}
+
+.container {
+    /* max- */ width: 1440px; /* ограничивает ширину контента на больших экранах */
+    margin: 0 auto; /* центрирует контейнер по горизонтали */
+    padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */
+}
