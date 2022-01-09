@@ -149,6 +149,26 @@ html {
     background-image: url('./assets/img/header-bg.jpg');
     background-position: center -90px;
     background-repeat: no-repeat;
+}
+
+.hero-section {
     height: 330px;
+    background-image: url('./assets/img/header-bg.jpg');
+    background-position: center -90px;
+    background-repeat: no-repeat;
     padding-top: 160px;
+    padding-bottom: 330px;
+}
+
+.section-title {
+    height: 80px;
+    color: #BDAE82;
+    text-align: center;
+    margin: 0;
+}
+
+.skills-section {
+    height: 482px;
+    background-color: #000000;
+    padding-top: 100px;
 }
