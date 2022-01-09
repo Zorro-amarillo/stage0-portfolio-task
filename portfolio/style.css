@@ -19,10 +19,13 @@
 body {
     font-family: 'Inter';
 }
-TODO:
-h1 {
+
+.hero-title {
     font-family: 'Merriweather';
-    font-weight: 700;
+    font-size: 60px;
+    color: #FFFFFF;
+    margin-top: 0;
+    margin-left: 80px;
 }
 
 .container {
@@ -118,4 +121,34 @@ html {
 .logo:hover {
     filter: invert(26%) sepia(15%) saturate(638%) hue-rotate(7deg) brightness(92%)
     contrast(87%);
+}
+
+.hero-text {
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 40px;
+    color: #FFFFFF;
+    margin-left: 80px;
+}
+
+.hero-button {
+    width: 220px;
+    height: 55px;
+    background: #BDAE82;
+    border-radius: 0px;
+    margin-left: 80px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 20px;
+    line-height: 40px;
+    color: #000000;
+}
+
+.hero-container {
+    background-image: url('./assets/img/header-bg.jpg');
+    background-position: center -90px;
+    background-repeat: no-repeat;
+    height: 330px;
+    padding-top: 160px;
 }
