@@ -145,10 +145,8 @@ html {
     color: #000000;
 }
 
-.hero-container {
-    background-image: url('./assets/img/header-bg.jpg');
-    background-position: center -90px;
-    background-repeat: no-repeat;
+.section {
+    background-color: #000000;
 }
 
 .hero-section {
@@ -161,14 +159,60 @@ html {
 }
 
 .section-title {
-    height: 80px;
+    font-family: Merriweather;
+    font-size: 40px;
+    line-height: 80px;
+    background-color: #000000;
     color: #BDAE82;
     text-align: center;
-    margin: 0;
+    padding: 0 20px;
+    margin: auto;
 }
 
 .skills-section {
-    height: 482px;
-    background-color: #000000;
     padding-top: 100px;
+    background-color: #000000;
 }
+
+#skills {
+    height: 382px;
+}
+
+.title-wrapper {
+    display:flex;
+    align-items: center;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 60px;
+    background-image: linear-gradient(to top, #000 39px, #bdae82 39px, #bdae82 41px, #000 41px);
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.skills-item {
+    width: 320px;
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: space-between;
+}
+
+.skills-title {
+    color: #FFFFFF;
+    font-size: 20px;
+    line-height: 40px;
+    align-self: center;
+}
+
+.skills-text {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 36px;
+    text-align: center;
+}
+
