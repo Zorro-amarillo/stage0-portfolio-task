@@ -83,7 +83,6 @@ html {
 
 .lang-link:hover {
     color: #BDAE82;
-    transition: .3s;
 }
 
 .lang-text {
@@ -189,8 +188,8 @@ html {
 
 .skills-list {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-around;
+    flex-wrap: wrap; /* посмотреть, почему не срабатывает */ FIXME:
 }
 
 .skills-item {
@@ -227,13 +226,12 @@ html {
     font-size: 20px;
     line-height: 40px;
     color: #BDAE82;
-    margin-left: 2px;
-    margin-right: 3px;
+    gap: 5px;
+    transition: .3s;
 }
 
 .button-transparent:hover {
     color: #ffffff;
-    transition: 0.3s;
 }
 
 .inline-block {
@@ -261,10 +259,34 @@ html {
     height: 560px;
     border-radius: 0px;
     opacity: 1;
+    transition: 0.3s;
 }
 
 .portfolio-image:hover {
     cursor: default;
     opacity: 0.5;
+}
+
+.video-player {
+    height: 705px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('assets/img/video-player.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.play-button {
+    background: transparent;
+    border: 0;
+    position: absolute;
     transition: 0.3s;
+}
+
+.play-button:hover {
+    filter: invert(26%) sepia(15%) saturate(638%) hue-rotate(7deg) brightness(92%)
+    contrast(87%);
+    cursor: pointer;
 }
