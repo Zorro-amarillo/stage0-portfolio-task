@@ -341,3 +341,59 @@ html {
     display: block;
     margin: 0 auto;
 }
+
+.contacts-section {
+    position: relative;
+    height: 700px;
+    background-image: url('assets/img/contacts-bg.jpg');
+    background-position: center 100px;
+    background-repeat: no-repeat;
+}
+
+.contacts-block {
+    position: absolute;
+    top: 160px;
+    left: 970px;
+    background-color: transparent;
+}
+
+.contacts-title {
+    font-family: Merriweather;
+    font-size: 40px;
+    line-height: 80px;
+    color: #BDAE82;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.text-input {
+    width: 450px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #BDAE82;
+    box-sizing: border-box;
+    border-radius: 0px;
+    margin-bottom: 20px;
+    font-family: inherit;
+}
+
+.textarea {
+    height: 100px;
+    width: 450px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #BDAE82;
+    box-sizing: border-box;
+    border-radius: 0px;
+    margin-bottom: 30px;
+    resize: none;
+    font-family: inherit;
+}
+
+::placeholder {
+    font-family: inherit;
+    color: #bdae82;
+    font-size: 20px;
+    line-height: 40px;
+    padding-left: 20px;
+    padding-top: 5px;
+}
