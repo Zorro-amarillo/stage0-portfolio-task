@@ -136,12 +136,15 @@ html {
     height: 55px;
     background: #BDAE82;
     border-radius: 0px;
-    margin-left: 80px;
     cursor: pointer;
     font-family: inherit;
     font-size: 20px;
     line-height: 40px;
     color: #000000;
+}
+
+.hero-button {
+    margin-left: 80px;
 }
 
 .section {
@@ -289,4 +292,52 @@ html {
     filter: invert(26%) sepia(15%) saturate(638%) hue-rotate(7deg) brightness(92%)
     contrast(87%);
     cursor: pointer;
+}
+
+.price-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.price-item {
+    display: block;
+    border: 3px solid #BDAE82;
+    width: 405px;
+    height: 505px;
+    justify-content: center;
+}
+
+.price-category {
+    font-family: Merriweather;
+    font-size: 28px;
+    line-height: 56px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.price-value {
+    font-family: Merriweather;
+    font-size: 24px;
+    line-height: 48px;
+    text-align: center;
+    color: #BDAE82;
+}
+
+.price-description {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 36px;
+    text-align: center;
+    color: #FFFFFF;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.button-price {
+    display: block;
+    margin: 0 auto;
 }
