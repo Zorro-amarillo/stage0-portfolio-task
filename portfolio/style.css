@@ -18,6 +18,7 @@
 
 body {
     font-family: 'Inter';
+    background-color: #000000;
 }
 
 .hero-title {
@@ -31,7 +32,7 @@ body {
 .container {
     /* max- */ width: 1440px; /* ограничивает ширину контента на больших экранах */
     margin: 0 auto; /* центрирует контейнер по горизонтали */
-    /* padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */ */
+    padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */
 }
 
 html {
@@ -93,13 +94,6 @@ html {
     font-size: 20px;
 }
 
-.header {
-    height: 90px;
-    background: url('assets/img/header-bg.jpg');
-    background-repeat: no-repeat;
-    background-position: center 0;
-}
-
 .header-container {
     display: flex;
     justify-content: flex-end;
@@ -107,11 +101,14 @@ html {
     left: 0px;
     top: 0px;
     height: 90px;
+    background: url('assets/img/header-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center 0;
 }
 
 .logo {
     margin-left: 20px;
-    background-image: url('./assets/svg/logo.svg'); /* добавляем Изменение цвета svg при наведении */
+    background-image: url('assets/svg/logo.svg'); /* добавляем Изменение цвета svg при наведении */
     background-size: contain;
     background-repeat: no-repeat;
     transition: 0.3s;
@@ -153,7 +150,7 @@ html {
 
 .hero-section {
     height: 330px;
-    background-image: url('./assets/img/header-bg.jpg');
+    background-image: url('assets/img/header-bg.jpg');
     background-position: center -90px;
     background-repeat: no-repeat;
     padding-top: 160px;

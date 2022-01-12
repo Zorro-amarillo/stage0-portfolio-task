@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <link rel="icon" href="assets\favicon.ico">
+    <link rel="icon" href="assets/favicon.ico">
     <link rel="stylesheet" href="style.css">
     <script src="index.js"></script>
 </head>
+
 <body>
     <header class="header">
         <div class="container header-container">
@@ -31,20 +33,23 @@
                         <a href="#contacts" class="nav-link">Contacts</a>
                     </li>
                 </ul>
-                </nav>
-                <div class="lang">
-                    <a href="#" class="lang-link">en</a><p class="lang-text">/</p><a href="#" class="lang-link">ru</a>
-                </div>
+            </nav>
+            <div class="lang">
+                <a href="#" class="lang-link">en</a>
+                <p class="lang-text">/</p><a href="#" class="lang-link">ru</a>
+            </div>
         </div>
     </header>
     <main class="main">
         <div class="container">
             <section class="section hero-section" id="#hero">
                 <h1 class="hero-title">Alexa Rise</h1>
-                <p class="hero-text">Save sincere emotions, romantic feelings and<br>happy moments of life together with professional<br> photographer Alexa Rise</p>
+                <p class="hero-text">Save sincere emotions, romantic feelings and<br>happy moments of life together with
+                    professional<br> photographer Alexa Rise</p>
                 <button class="button-gold hero-button" onclick="window.location.href = '#';">Hire me</button>
             </section>
-            <section class="section main-section skills-section" id="#skills"> FIXME: <!-- иконки добавить как фоновые изображения -->
+            <section class="section main-section skills-section" id="#skills"> FIXME:
+                <!-- иконки добавить как фоновые изображения -->
                 <div class="title-wrapper">
                     <h2 class="section-title">Skills</h2>
                 </div>
@@ -84,10 +89,14 @@
                     <h2 class="section-title">Portfolio</h2>
                 </div>
                 <div class="portfolio-buttons">
-                    <button class="button-transparent inline-block" onclick="window.location.href = '#';">Winter</button>
-                    <button class="button-transparent inline-block" onclick="window.location.href = '#';">Spring</button>
-                    <button class="button-transparent inline-block" onclick="window.location.href = '#';">Summer</button>
-                    <button class="button-transparent inline-block" onclick="window.location.href = '#';">Autumn</button>
+                    <button class="button-transparent inline-block"
+                        onclick="window.location.href = '#';">Winter</button>
+                    <button class="button-transparent inline-block"
+                        onclick="window.location.href = '#';">Spring</button>
+                    <button class="button-transparent inline-block"
+                        onclick="window.location.href = '#';">Summer</button>
+                    <button class="button-transparent inline-block"
+                        onclick="window.location.href = '#';">Autumn</button>
                 </div>
                 <div class="portfolio-photos">
                     <img src="assets/img/portfolio-img-1.jpg" alt="Portfolio photo 1" class="portfolio-image">
@@ -115,7 +124,7 @@
                     <h2 class="section-title">Price</h2>
                 </div>
                 <div class="price-list">
-                    <span class="price-item">
+                    <div class="price-item">
                         <h3 class="price-category">Standard</h3>
                         <h4 class="price-value">500 $</h4>
                         <ul class="price-description">
@@ -125,9 +134,10 @@
                             <li>Readiness 2-3 weeks</li>
                             <li>Make up, visage</li>
                         </ul>
-                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order shooting</button>
-                    </span>
-                    <span class="price-item">
+                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order
+                            shooting</button>
+                    </div>
+                    <div class="price-item">
                         <h3 class="price-category">Premium</h3>
                         <h4 class="price-value">700 $</h4>
                         <ul class="price-description">
@@ -137,9 +147,10 @@
                             <li>Readiness 1-2 weeks</li>
                             <li>Make up, visage</li>
                         </ul>
-                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order shooting</button>
-                    </span>
-                    <span class="price-item">
+                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order
+                            shooting</button>
+                    </div>
+                    <div class="price-item">
                         <h3 class="price-category">Gold</h3>
                         <h4 class="price-value">1000 $</h4>
                         <ul class="price-description">
@@ -149,8 +160,9 @@
                             <li>Readiness 1 week</li>
                             <li>Make up, visage, hairstyle</li>
                         </ul>
-                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order shooting</button>
-                    </span>
+                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order
+                            shooting</button>
+                    </div>
                 </div>
             </section>
             <section class="section main-section contacts-section" id="#contacts">
@@ -172,13 +184,12 @@
     </main>
     <footer class="footer">
         <div class="container footer-container">
-            <span class="footer-copyright">
+            <div class="footer-copyright">
                 <p class="copyright-item">&#169;</p>
                 <p class="copyright-item">2022</p>
-                <a class="footer-link" href="https://github.com/rolling-scopes-school" alt="RS School GitHub">github</a>
-            </span>
-            
-            <a class="footer-link" href="https://rs.school/" alt="Rolling Scopes School">Rolling Scopes School</a>
+                <a class="footer-link" href="https://github.com/rolling-scopes-school" title="RS School GitHub">github</a>
+            </div>
+            <a class="footer-link" href="https://rs.school/" title="Rolling Scopes School">Rolling Scopes School</a>
             <span class="social-list">
                 <svg class="icon social-icons">
                     <use xlink:href="assets/svg/sprite.svg#instagram"></use>
@@ -196,4 +207,5 @@
         </div>
     </footer>
 </body>
+
 </html>
