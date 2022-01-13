@@ -18,26 +18,77 @@
 
 body {
     font-family: 'Inter';
-    background-color: #000000;
+    /* background-color: #000000; */
 }
 
-.hero-title {
-    font-family: 'Merriweather';
-    font-size: 60px;
-    color: #FFFFFF;
-    margin-top: 0;
-    margin-left: 80px;
+header,
+main,
+footer {
+    border: 1px solid red;
 }
 
 .container {
     /* max- */ width: 1440px; /* ограничивает ширину контента на больших экранах */
     margin: 0 auto; /* центрирует контейнер по горизонтали */
-    padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */
+    /* padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */  */
 }
 
 html {
     scroll-behavior: smooth;
 }
+
+.button-gold {
+    width: 220px;
+    height: 55px;
+    background: #BDAE82;
+    border-radius: 0px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 20px;
+    line-height: 40px;
+    color: #000000;
+}
+
+.section {
+    background-color: #000000;
+}
+
+.section-title {
+    font-family: Merriweather;
+    font-size: 40px;
+    line-height: 80px;
+    background-color: #000000;
+    color: #BDAE82;
+    text-align: center;
+    padding: 0 20px;
+    margin: auto;
+}
+
+.main-section {
+    padding-top: 100px;
+    background-color: #000000;
+}
+
+.title-wrapper {
+    display: flex;
+    align-items: center;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 60px;
+    background-image: linear-gradient(to top, #000 39px, #bdae82 39px, #bdae82 41px, #000 41px);
+}
+
+.icon {
+    fill: #FFFFFF;
+    transition: .3s;
+}
+
+.icon:hover {
+    fill: #BDAE82;
+    cursor: pointer;
+}
+
+/* Header style start */
 
 .nav {
     margin-left: auto;
@@ -47,10 +98,10 @@ html {
     display: flex;
     list-style: none;
     margin-left: auto;
+    gap: 30px;
 }
 
 .nav-link {
-    padding: 0 30px;
     line-height: 50px;
     text-decoration: none;
     font-family: 'Inter';
@@ -78,6 +129,7 @@ html {
     font-family: 'Inter';
     font-weight: 700;
     font-size: 20px;
+    line-height: 50px;
     color: #FFFFFF;
     transition: .3s;
 }
@@ -92,6 +144,7 @@ html {
     font-family: 'Inter';
     font-weight: 700;
     font-size: 20px;
+    line-height: 50px;
 }
 
 .header-container {
@@ -104,6 +157,7 @@ html {
     background: url('assets/img/header-bg.jpg');
     background-repeat: no-repeat;
     background-position: center 0;
+    gap: 30px;
 }
 
 .logo {
@@ -119,71 +173,44 @@ html {
     contrast(87%);
 }
 
+/* Header style end */
+
+/* Main__hero style start */
+
+.hero-title {
+    font-family: 'Merriweather';
+    font-size: 60px;
+    line-height: 120px;
+    color: #FFFFFF;
+}
+
 .hero-text {
     font-family: 'Inter';
     font-weight: 400;
     font-size: 20px;
     line-height: 40px;
     color: #FFFFFF;
-    margin-left: 80px;
-}
-
-.button-gold {
-    width: 220px;
-    height: 55px;
-    background: #BDAE82;
-    border-radius: 0px;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 20px;
-    line-height: 40px;
-    color: #000000;
-}
-
-.hero-button {
-    margin-left: 80px;
-}
-
-.section {
-    background-color: #000000;
 }
 
 .hero-section {
+    display: flex;
+    flex-direction: column;
     height: 330px;
     background-image: url('assets/img/header-bg.jpg');
     background-position: center -90px;
     background-repeat: no-repeat;
     padding-top: 160px;
     padding-bottom: 330px;
+    gap: 10px;
+    padding-left: 80px;
 }
 
-.section-title {
-    font-family: Merriweather;
-    font-size: 40px;
-    line-height: 80px;
-    background-color: #000000;
-    color: #BDAE82;
-    text-align: center;
-    padding: 0 20px;
-    margin: auto;
-}
+/* Main__hero style end */
 
-.main-section {
-    padding-top: 100px;
-    background-color: #000000;
-}
+/* Main__skills style start */
 
 .skills-section {
     height: 382px;
-}
-
-.title-wrapper {
-    display:flex;
-    align-items: center;
-    width: 50%;
-    margin: auto;
-    margin-bottom: 60px;
-    background-image: linear-gradient(to top, #000 39px, #bdae82 39px, #bdae82 41px, #000 41px);
 }
 
 .skills-list {
@@ -214,6 +241,10 @@ html {
     line-height: 36px;
     text-align: center;
 }
+
+/* Main__skills style end */
+
+/* Main__portfolio style start */
 
 .button-transparent {
     width: 220px;
@@ -267,6 +298,10 @@ html {
     opacity: 0.5;
 }
 
+/* Main__portfolio style end */
+
+/* Main__video style start */
+
 .video-player {
     height: 705px;
     display: flex;
@@ -290,6 +325,10 @@ html {
     contrast(87%);
     cursor: pointer;
 }
+
+/* Main__video style end */
+
+/* Main__price style start */
 
 .price-list {
     display: flex;
@@ -338,6 +377,10 @@ html {
     display: block;
     margin: 0 auto;
 }
+
+/* Main__price style end */
+
+/* Main__contacts style start */
 
 .contacts-section {
     position: relative;
@@ -395,12 +438,15 @@ html {
     padding-top: 5px;
 }
 
+/* Main__contacts style end */
+
+/* Footer style start */
+
 .footer {
     height: 150px;
 }
 
 .footer-container {
-    height: 150px;
     background-color: #000000;
     display: flex;
     justify-content: space-between;
@@ -452,12 +498,4 @@ html {
     color: #BDAE82;
 }
 
-.icon {
-    fill: #FFFFFF;
-    transition: .3s;
-}
-
-.icon:hover {
-    fill: #BDAE82;
-    cursor: pointer;
-}
+/* Footer style end */
