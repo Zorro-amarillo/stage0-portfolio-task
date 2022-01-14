@@ -182,6 +182,8 @@ html {
     font-size: 60px;
     line-height: 120px;
     color: #FFFFFF;
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 .hero-text {
@@ -190,6 +192,8 @@ html {
     font-size: 20px;
     line-height: 40px;
     color: #FFFFFF;
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 
 .hero-section {
@@ -221,7 +225,7 @@ html {
 
 .skills-item {
     width: 320px;
-    height: 240px;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -233,6 +237,8 @@ html {
     font-size: 20px;
     line-height: 40px;
     align-self: center;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
 .skills-text {
@@ -240,6 +246,16 @@ html {
     font-size: 18px;
     line-height: 36px;
     text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    max-width: 280px;
+    margin-left: 20px;
+}
+
+.skills-icon {
+    height: 50px;
+    width: auto;
+    margin-bottom: 50px;
 }
 
 /* Main__skills style end */
@@ -273,6 +289,7 @@ html {
     display: flex;
     justify-content: center;
     padding-bottom: 35px;
+    gap: 5px;
 }
 
 .portfolio-photos {
@@ -283,6 +300,7 @@ html {
     flex-wrap: wrap;
     justify-content: space-around;
     align-content: space-around;
+    gap: 25px;
 }
 
 .portfolio-image {
@@ -333,17 +351,20 @@ html {
 .price-list {
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding-left: 20px;
+    padding-right: 20px;
     gap: 25px;
 }
 
 .price-item {
     display: block;
     border: 3px solid #BDAE82;
-    width: 405px;
-    height: 505px;
+    width: 450px;
     justify-content: center;
+    padding-top: 39px;
+    padding-bottom: 40px;
 }
 
 .price-category {
@@ -352,6 +373,8 @@ html {
     line-height: 56px;
     text-align: center;
     color: #FFFFFF;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
 .price-value {
@@ -360,6 +383,8 @@ html {
     line-height: 48px;
     text-align: center;
     color: #BDAE82;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
 .price-description {
@@ -371,6 +396,9 @@ html {
     color: #FFFFFF;
     list-style-type: none;
     padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 40px;
+    height: 180px;
 }
 
 .button-price {
@@ -424,7 +452,7 @@ html {
     border: 2px solid #BDAE82;
     box-sizing: border-box;
     border-radius: 0px;
-    margin-bottom: 30px;
+    margin-bottom: 26px;
     resize: none;
     font-family: inherit;
 }
@@ -434,8 +462,7 @@ html {
     color: #bdae82;
     font-size: 20px;
     line-height: 40px;
-    padding-left: 20px;
-    padding-top: 5px;
+    padding-left: 18px;
 }
 
 /* Main__contacts style end */
@@ -451,14 +478,7 @@ html {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-.rss {
-    font-family: Inter;
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 50px;
-    color: #FFFFFF;
+    padding-bottom: 16px;
 }
 
 .footer-copyright {
@@ -485,17 +505,22 @@ html {
 }
 
 .footer-link {
-    display: block;
+    display: flex;
     text-decoration: none;
     font-family: 'Inter';
     font-weight: 400;
     font-size: 20px;
+    line-height: 50px;
     color: #FFFFFF;
     transition: .3s;
 }
 
 .footer-link:hover {
     color: #BDAE82;
+}
+
+.rss {
+    margin-left: 20px;
 }
 
 /* Footer style end */
