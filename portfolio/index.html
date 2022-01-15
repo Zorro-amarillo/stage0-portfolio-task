@@ -8,7 +8,7 @@
     <title>Portfolio</title>
     <link rel="icon" href="assets/favicon.ico">
     <link rel="stylesheet" href="style.css">
-    <script src="index.js"></script>
+    <script src="index.js" type="text/javascript"></script>
 </head>
 
 <body>
@@ -16,7 +16,9 @@
 <!-- Header start -->
     <header class="header">
         <div class="container header-container">
-            <img src="assets/svg/logo.svg" alt="logo" class="logo">
+            <a href="#">
+                <img src="assets/svg/logo.svg" alt="logo" class="logo">
+            </a>
             <nav class="nav">
                 <ul class="nav-list">
                     <li class="nav-item">
@@ -37,7 +39,7 @@
                 </ul>
             </nav>
             <div class="lang">
-                <a href="#" class="lang-link">en</a>
+                <a href="#" class="lang-link lang-active">en</a>
                 <p class="lang-text">/</p><a href="#" class="lang-link">ru</a>
             </div>
         </div>
@@ -51,8 +53,8 @@
 <!-- Main__hero start -->
             <section class="section hero-section" id="hero">
                 <h1 class="hero-title">Alexa Rise</h1>
-                <p class="hero-text">Save sincere emotions, romantic feelings and<br>happy moments of life together with
-                    professional<br> photographer Alexa Rise</p>
+                <p class="hero-text">Save sincere emotions, romantic feelings and happy moments of life together with
+                    professional photographer Alexa Rise</p>
                 <button class="button-gold" onclick="window.location.href = '#';">Hire me</button>
             </section>
 <!-- Main__hero end -->
@@ -191,8 +193,6 @@
                     <h2 class="contacts-title">Contact me</h2>
                     <form>
                         <input type="email" placeholder="E-mail" class="text-input">
-                    </form>
-                    <form>
                         <input type="tel" placeholder="Phone" class="text-input">
                     </form>
                     <form>
@@ -215,21 +215,37 @@
                 <p class="copyright-item">2022</p>
                 <a class="footer-link github" href="https://github.com/rolling-scopes-school" title="RS School GitHub">github</a>
             </div>
-            <a class="footer-link rss" href="https://rs.school/" title="Rolling Scopes School">Rolling Scopes School</a>
-            <span class="social-list">
-                <svg class="icon social-icons">
-                    <use xlink:href="assets/svg/sprite.svg#instagram"></use>
-                </svg>
-                <svg class="icon social-icons">
-                    <use xlink:href="assets/svg/sprite.svg#fb"></use>
-                </svg>
-                <svg class="icon social-icons">
-                    <use xlink:href="assets/svg/sprite.svg#twitter"></use>
-                </svg>
-                <svg class="icon social-icons">
-                    <use xlink:href="assets/svg/sprite.svg#pinterest"></use>
-                </svg>
-            </span>
+            <a class="footer-link rss" href="https://rs.school/js-stage0/" title="Rolling Scopes School">Rolling Scopes School</a>
+            <ul class="social-list">
+                <li>
+                    <a href="https://www.instagram.com/rollingscopes/">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#instagram"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/groups/TheRollingScopes/">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#fb"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/rollingscopes">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#twitter"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.pinterest.com">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#pinterest"></use>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
         </div>
     </footer>
 <!-- Footer end -->
