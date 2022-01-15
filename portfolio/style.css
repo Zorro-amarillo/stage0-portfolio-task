@@ -454,6 +454,10 @@ html {
     border-radius: 0px;
     margin-bottom: 20px;
     font-family: inherit;
+    color: #BDAE82;
+    font-size: 20px;
+    line-height: 40px;
+    padding-left: 18px;
 }
 
 .textarea {
@@ -466,6 +470,10 @@ html {
     margin-bottom: 26px;
     resize: none;
     font-family: inherit;
+    color: #BDAE82;
+    font-size: 20px;
+    line-height: 40px;
+    padding-left: 18px;
 }
 
 ::placeholder {
@@ -473,7 +481,6 @@ html {
     color: #bdae82;
     font-size: 20px;
     line-height: 40px;
-    padding-left: 18px;
 }
 
 /* Main__contacts style end */
