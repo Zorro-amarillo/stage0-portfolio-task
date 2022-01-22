@@ -37,18 +37,20 @@
 
 body {
     font-family: 'Inter';
-    margin: 0;
-    background-color: var(--color-black);
+    margin: 0 auto;
+    /* background-color: var(--color-black); */
 }
 
 .container {
-    /* max- */ width: 1440px; /* ограничивает ширину контента на больших экранах */
+    max-width: 1440px; /* ограничивает ширину контента на больших экранах */
     margin: 0 auto; /* центрирует контейнер по горизонтали */
-    /* padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */  */
+    /* flex-basis: fit-content; */
+    /* padding: 0 20px; /* чтобы контент не прилипал к краям при уменьшении ширины экрана */ */
 }
 
 html {
     scroll-behavior: smooth;
+    display: flex;
 }
 
 .button-gold {
@@ -227,8 +229,8 @@ html {
 .hero-section {
     display: flex;
     flex-direction: column;
-    height: 330px;
     background-image: url('assets/img/header-bg.jpg');
+    background-size: 100% auto;
     background-position: center -90px;
     background-repeat: no-repeat;
     padding-top: 160px;
@@ -242,7 +244,7 @@ html {
 /* Main__skills styles start */
 
 .skills-section {
-    height: 382px;
+    padding-bottom: 10px;
 }
 
 .skills-list {
@@ -325,19 +327,21 @@ html {
 }
 
 .portfolio-photos {
-    margin-top: 25px;
+    padding-top: 25px;
+    padding-left: 20px;
+    padding-right: 20px;
+    /* margin-top: 25px;
     margin-left: 20px;
-    margin-right: 20px;
+    margin-right: 20px; */
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: space-between;
     align-content: space-around;
     gap: 25px;
 }
 
 .portfolio-image {
     width: 450px;
-    height: 560px;
     border-radius: 0px;
     transition: 0.3s;
 }
@@ -565,3 +569,30 @@ html {
 }
 
 /* Footer styles end */
+
+/* Media Queries start */
+
+@media (max-width: 1440px) {
+
+    .skills-item {
+        width: 50%;
+    }
+
+    .skills-text {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    
+}
+
+@media (max-width: 480px) {
+    
+}
+
+@media (max-width: 320px) {
+    
+}
+
+/* Media Queries end */
