@@ -737,6 +737,16 @@ html {
     .portfolio-photos {
         justify-content: center;
     }
+    .video-player {
+        height: 418px;
+        background-image: url('assets/img/video-player-small.jpg');
+        margin-top: 68px;
+    }
+    .play-button-image {
+        width: 50%;
+        height: 50%;
+    }
+}
 
 @media (max-width: 480px) {
     
