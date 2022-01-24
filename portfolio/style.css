@@ -38,7 +38,7 @@
 body {
     font-family: 'Inter';
     margin: 0 auto;
-    /* background-color: var(--color-black); */
+    background-color: var(--color-black);
 }
 
 .container {
@@ -618,7 +618,8 @@ html {
     }
     .title-wrapper {
         margin-bottom: 36px;
-        align-items: center;
+        padding-top: 40px;
+        padding-bottom: 20px;
     }
     .section-title {
         font-size: 32px;
@@ -705,9 +706,12 @@ html {
         max-width: 390px;
         margin-bottom: 50px;
     }
+    .skills-section {
+        padding-top: 60px;
+    }
     .skills-list {
         justify-content: space-evenly;
-        margin-top: 65px;
+        margin-top: 45px;
         row-gap: 75px;
         padding-right: 10px;
         padding-left: 5px;
@@ -728,48 +732,62 @@ html {
         margin-bottom: 30px;
     }
     .portfolio-section {
-        padding-top: 170px;
+        padding-top: 130px;
     }
     .portfolio-buttons {
         max-width: 445px;
         flex-wrap: wrap;
-        margin: 70px auto 0;
+        margin: 50px auto 0;
     }
     .portfolio-photos {
         justify-content: center;
     }
+    .video-section {
+        padding-top: 60px;
+    }
     .video-player {
         height: 418px;
         background-image: url('assets/img/video-player-small.jpg');
-        margin-top: 72px;
+        margin-top: 50px;
     }
     .play-button-image {
         width: 50%;
         height: 50%;
     }
+    .price-section {
+        padding-top: 60px;
+    }
     .price-list {
         flex-wrap: wrap;
         justify-content: center;
-        margin-top: 75px;
+        margin-top: 50px;
         row-gap: 50px;
     }
     .price-item {
         width: 420px;
     }
     .contacts-section {
+        display: flex;
         background-image: url('assets/img/contacts-small.jpg');
-        margin: 0 auto;
         height: 600px;
+        margin: 0 auto;
+        padding-top: 0;
+        padding-bottom: 100px;
+        align-items: center;
     }
     .contacts-block {
-        top: 160px;
+        top: 60px;
         left: 160;
         width: 450px;
+        position: static;
+        margin: 0 auto;
+        padding-top: 150px;
     }
     .contacts-title {
         font-size: 32px;
         line-height: 64px;
         text-align: center;
+        margin-bottom: 40px;
     }
     .contacts-button {
         margin-left: 115px;
@@ -804,11 +822,15 @@ html {
 }
 
 @media (max-width: 480px) {
-    
+    .container {
+        max-width: 480px;
+    }
 }
 
 @media (max-width: 320px) {
-    
+    .container {
+        max-width: 320px;
+    }
 }
 
 /* Media Queries end */
