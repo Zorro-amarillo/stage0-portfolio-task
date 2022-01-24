@@ -680,6 +680,24 @@ html {
     .lang {
         margin-left: auto;
     }
+    .hero-section {
+        background-image: url('assets/img/header-bg-small.jpg');
+        background-repeat: no-repeat;
+        padding-top: 78px;
+        padding-left: 60px;
+        padding-bottom: 152px;
+    }
+    .hero-title {
+        font-size: 32px;
+        line-height: 64px;
+        margin-bottom: 10px;
+    }
+    .hero-text {
+        font-size: 20px;
+        line-height: 24px;
+        max-width: 390px;
+        margin-bottom: 50px;
+    }
 
 @media (max-width: 480px) {
     
