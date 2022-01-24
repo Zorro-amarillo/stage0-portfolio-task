@@ -725,6 +725,18 @@ html {
     .skills-icon {
         margin-bottom: 30px;
     }
+    .portfolio-section {
+        padding-top: 170px;
+        padding-left: 20px;
+    }
+    .portfolio-buttons {
+        max-width: 445px;
+        flex-wrap: wrap;
+        margin: 70px auto 0;
+    }
+    .portfolio-photos {
+        justify-content: center;
+    }
 
 @media (max-width: 480px) {
     
