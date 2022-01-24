@@ -480,8 +480,9 @@ html {
 .contacts-block {
     position: absolute;
     top: 160px;
-    left: 970px;
+    right: 20px;
     background-color: transparent;
+    max-width: 450px;
 }
 
 .contacts-title {
