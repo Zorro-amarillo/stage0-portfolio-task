@@ -774,6 +774,33 @@ html {
     .contacts-button {
         margin-left: 115px;
     }
+    .footer-container {
+        flex-direction: column;
+        align-content: space-around;
+        height: 190px;
+        padding: 28px 0;
+    }
+    .footer-copyright {
+        line-height: 24px;
+    }
+    .footer-link {
+        line-height: 24px;
+    }
+    .footer-container {
+        align-content: space-around;
+    }
+    .social-list {
+        list-style-type: none;
+        margin: 0;
+        padding-left: 20px;
+    }
+    .social-icons {
+        height: 32px;
+    }
+    .rss {
+        margin-left: 10px;
+        margin-bottom: 5px;
+    }
 }
 
 @media (max-width: 480px) {
