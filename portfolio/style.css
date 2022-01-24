@@ -596,6 +596,12 @@ html {
 
 /* Media Queries start */
 
+@media (max-width: 1440px) {
+    .skills-list {
+        row-gap: 75px;
+    }
+}
+
 @media (max-width: 768px) {
     :root {
         --font-size-32: 32px;
@@ -697,6 +703,27 @@ html {
         line-height: 24px;
         max-width: 390px;
         margin-bottom: 50px;
+    }
+    .skills-list {
+        justify-content: space-evenly;
+        margin-top: 65px;
+        row-gap: 75px;
+        padding-left: 10px;
+    }
+    .skills-item {
+        width: 50%;
+        width: 300px;
+    }
+    .skills-title {
+        margin-bottom: 0;
+        padding-bottom: 20px;
+    }
+    .skills-text {
+        margin: 0 auto;
+        line-height: 22px;
+    }
+    .skills-icon {
+        margin-bottom: 30px;
     }
 
 @media (max-width: 480px) {
