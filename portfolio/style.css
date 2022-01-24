@@ -746,6 +746,16 @@ html {
         width: 50%;
         height: 50%;
     }
+    .price-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 75px;
+        padding-left: 35px;
+        row-gap: 50px;
+    }
+    .price-item {
+        width: 420px;
+    }
 }
 
 @media (max-width: 480px) {
