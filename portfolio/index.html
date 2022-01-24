@@ -7,8 +7,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="assets/css/normalize.css">
     <link rel="stylesheet" href="style.css">
-    <script src="index.js" type="text/javascript"></script>
+    <script src="index.js"></script>
 </head>
 
 <body>
@@ -37,10 +38,25 @@
                         <a href="#contacts" class="nav-link">Contacts</a>
                     </li>
                 </ul>
+                <div class="nav-close">
+                    <span class="nav-close-line"></span>
+                    <span class="nav-close-line"></span>
+                </div>
             </nav>
             <div class="lang">
                 <a href="#" class="lang-link lang-active">en</a>
                 <p class="lang-text">/</p><a href="#" class="lang-link">ru</a>
+            </div>
+            <div class="nav-burger burger">
+                <span class="burger-line burger-line-first">
+
+                </span>
+                <span class="burger-line burger-line-second">
+
+                </span>
+                <span class="burger-line burger-line-third">
+
+                </span>
             </div>
         </div>
     </header>
@@ -98,7 +114,7 @@
 <!-- Main__skills end -->
 
 <!-- Main__portfolio start -->
-            <section class="section main-section" id="portfolio">
+            <section class="section main-section portfolio-section" id="portfolio">
                 <div class="title-wrapper">
                     <h2 class="section-title">Portfolio</h2>
                 </div>
@@ -109,15 +125,13 @@
                         onclick="window.location.href = '#';">Spring</button>
                     <button class="button-transparent inline-block"
                         onclick="window.location.href = '#';">Summer</button>
-                    <button class="button-transparent inline-block"
+                    <button class="button-gold inline-block"
                         onclick="window.location.href = '#';">Autumn</button>
                 </div>
                 <div class="portfolio-photos">
                     <img src="assets/img/portfolio-img-1.jpg" alt="Portfolio photo 1" class="portfolio-image">
                     <img src="assets/img/portfolio-img-2.jpg" alt="Portfolio photo 2" class="portfolio-image">
                     <img src="assets/img/portfolio-img-3.jpg" alt="Portfolio photo 3" class="portfolio-image">
-                </div>
-                <div class="portfolio-photos">
                     <img src="assets/img/portfolio-img-4.jpg" alt="Portfolio photo 4" class="portfolio-image">
                     <img src="assets/img/portfolio-img-5.jpg" alt="Portfolio photo 5" class="portfolio-image">
                     <img src="assets/img/portfolio-img-6.jpg" alt="Portfolio photo 6" class="portfolio-image">
@@ -126,20 +140,20 @@
 <!-- Main__portfolio end -->
 
 <!-- Main__video start -->
-            <section class="section main-section" id="video">
+            <section class="section main-section video-section" id="video">
                 <div class="title-wrapper">
                     <h2 class="section-title">Video</h2>
                 </div>
                 <div class="video-player">
                     <button class="play-button" onclick="window.location.href = '#';">
-                        <img src="assets/svg/play.svg" alt="play">
+                        <img src="assets/svg/play.svg" alt="play" class="play-button-image">
                     </button>
                 </div>
             </section>
 <!-- Main__video end -->
 
 <!-- Main__price start -->
-            <section class="section main-section" id="price">
+            <section class="section main-section price-section" id="price">
                 <div class="title-wrapper">
                     <h2 class="section-title">Price</h2>
                 </div>
@@ -198,7 +212,7 @@
                     <form>
                         <textarea placeholder="Message" class="textarea"></textarea>
                     </form>
-                    <button class="button-gold" onclick="window.location.href = '#';">Send message</button>
+                    <button class="button-gold contacts-button" onclick="window.location.href = '#';">Send message</button>
                 </div>
             </section>
 <!-- Main__contacts end -->
@@ -213,7 +227,7 @@
             <div class="footer-copyright">
                 <p class="copyright-item">&#169;</p>
                 <p class="copyright-item">2022</p>
-                <a class="footer-link github" href="https://github.com/rolling-scopes-school" title="RS School GitHub">github</a>
+                <a class="footer-link github" href="https://github.com/Zorro-amarillo" title="RS School GitHub">github</a>
             </div>
             <a class="footer-link rss" href="https://rs.school/js-stage0/" title="Rolling Scopes School">Rolling Scopes School</a>
             <ul class="social-list">
@@ -250,6 +264,7 @@
     </footer>
 <!-- Footer end -->
 
+<script src="index.js"></script>
 </body>
 
 </html>
