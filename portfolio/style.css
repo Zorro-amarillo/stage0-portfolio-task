@@ -822,15 +822,47 @@ html {
     }
 }
 
+@media (max-width: 620px) {
+    .nav-open {
+        width: 100%;
+    }
+}
+
 @media (max-width: 480px) {
     .container {
         max-width: 480px;
+    }
+    .skills-item {
+        width: 100%;
+    }
+    .contacts-block {
+        max-width: 300px;
+    }
+    .text-input,
+    .textarea {
+        width: 300px;
+    }
+    .contacts-button {
+        margin-left: 0;
     }
 }
 
 @media (max-width: 320px) {
     .container {
         max-width: 320px;
+    }
+    .skills-item {
+        width: 100%;
+    }
+    .contacts-block {
+        max-width: 300px;
+    }
+    .text-input,
+    .textarea {
+        width: 300px;
+    }
+    .contacts-button {
+        margin-left: 0;
     }
 }
 
