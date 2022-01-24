@@ -630,6 +630,7 @@ html {
         background-position: center 0;
         padding-left: 60px;
         padding-right: 50px;
+        gap: 40px;
     }
     .nav-burger {
         display: block;
@@ -708,11 +709,12 @@ html {
         justify-content: space-evenly;
         margin-top: 65px;
         row-gap: 75px;
-        padding-left: 10px;
+        padding-right: 10px;
+        padding-left: 5px;
     }
     .skills-item {
         width: 50%;
-        width: 300px;
+        max-width: 300px;
     }
     .skills-title {
         margin-bottom: 0;
@@ -727,7 +729,6 @@ html {
     }
     .portfolio-section {
         padding-top: 170px;
-        padding-left: 20px;
     }
     .portfolio-buttons {
         max-width: 445px;
@@ -740,7 +741,7 @@ html {
     .video-player {
         height: 418px;
         background-image: url('assets/img/video-player-small.jpg');
-        margin-top: 68px;
+        margin-top: 72px;
     }
     .play-button-image {
         width: 50%;
@@ -750,7 +751,6 @@ html {
         flex-wrap: wrap;
         justify-content: center;
         margin-top: 75px;
-        padding-left: 35px;
         row-gap: 50px;
     }
     .price-item {
@@ -763,7 +763,7 @@ html {
     }
     .contacts-block {
         top: 160px;
-        left: 169px;
+        left: 160;
         width: 450px;
     }
     .contacts-title {
@@ -779,6 +779,7 @@ html {
         align-content: space-around;
         height: 190px;
         padding: 28px 0;
+        align-content: space-around;
     }
     .footer-copyright {
         line-height: 24px;
@@ -786,20 +787,19 @@ html {
     .footer-link {
         line-height: 24px;
     }
-    .footer-container {
-        align-content: space-around;
-    }
     .social-list {
         list-style-type: none;
         margin: 0;
-        padding-left: 20px;
+        padding-right: 30px;
+        padding-bottom: 5px;
     }
     .social-icons {
         height: 32px;
     }
     .rss {
-        margin-left: 10px;
-        margin-bottom: 5px;
+        margin-right: 0;
+        margin-left: 0;
+        margin-bottom: 10px;
     }
 }
 
