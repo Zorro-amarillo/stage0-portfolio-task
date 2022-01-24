@@ -756,6 +756,24 @@ html {
     .price-item {
         width: 420px;
     }
+    .contacts-section {
+        background-image: url('assets/img/contacts-small.jpg');
+        margin: 0 auto;
+        height: 600px;
+    }
+    .contacts-block {
+        top: 160px;
+        left: 169px;
+        width: 450px;
+    }
+    .contacts-title {
+        font-size: 32px;
+        line-height: 64px;
+        text-align: center;
+    }
+    .contacts-button {
+        margin-left: 115px;
+    }
 }
 
 @media (max-width: 480px) {
