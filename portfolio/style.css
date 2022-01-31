@@ -341,6 +341,11 @@ html {
     color: var(--color-white);
 }
 
+.button-transparent.active {
+    background: var(--color-gold);
+    color: var(--color-black);
+}
+
 .inline-block {
     display: inline-block;
 }

@@ -189,3 +189,24 @@ const portfolioImageAutumnSix = document.querySelector('.portfolio-photo-6');
 portfolioBtnAutumnSix.addEventListener('click', () => {
     portfolioImageAutumnSix.src = "assets/img/autumn/6.jpg"
 });
+
+// Active button illumination
+
+const portfolioBtn = document.querySelectorAll('.button-transparent');
+
+for(let btnItem of portfolioBtn) {
+    btnItem.addEventListener('click', function() {
+        let currentBtn = btnItem;
+        // let btnId = currentBtn.getAttribute('data-season');
+        // let currentSeason = document.querySelector(btnId);
+
+        // console.log(btnId);
+
+        portfolioBtn.forEach(function(btnItem) {
+            btnItem.classList.remove('active');
+        });
+
+        currentBtn.classList.add('active');
+        // currentSeason.classList.add('active');
+    });
+}
