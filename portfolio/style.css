@@ -184,7 +184,7 @@ html {
     color: var(--color-gold);
 }
 
-.lang-active {
+.lang-link.active {
     color: var(--color-gold);
 }
 
