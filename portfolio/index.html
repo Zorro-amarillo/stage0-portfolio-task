@@ -9,7 +9,6 @@
     <link rel="icon" href="assets/favicon.ico">
     <link rel="stylesheet" href="assets/css/normalize.css">
     <link rel="stylesheet" href="style.css">
-    <script src="index.js"></script>
 </head>
 
 <body>
@@ -23,19 +22,19 @@
             <nav class="nav">
                 <ul class="nav-list">
                     <li class="nav-item">
-                        <a href="#skills" class="nav-link">Skills</a>
+                        <a href="#skills" class="nav-link" data-i18="skills">Skills</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#portfolio" class="nav-link">Portfolio</a>
+                        <a href="#portfolio" class="nav-link" data-i18="portfolio">Portfolio</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#video" class="nav-link">Video</a>
+                        <a href="#video" class="nav-link" data-i18="video">Video</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#price" class="nav-link">Price</a>
+                        <a href="#price" class="nav-link" data-i18="price">Price</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#contacts" class="nav-link">Contacts</a>
+                        <a href="#contacts" class="nav-link" data-i18="contacts">Contacts</a>
                     </li>
                 </ul>
                 <div class="nav-close">
@@ -44,8 +43,9 @@
                 </div>
             </nav>
             <div class="lang">
-                <a href="#" class="lang-link lang-active">en</a>
-                <p class="lang-text">/</p><a href="#" class="lang-link">ru</a>
+                <a href="#" class="lang-link en-lang active" id="en" onclick="changeLang(en);">en</a>
+                <p class="lang-text">/</p>
+                <a href="#" class="lang-link ru-lang" id="ru" onclick="changeLang(ru);">ru</a>
             </div>
             <div class="nav-burger burger">
                 <span class="burger-line burger-line-first">
@@ -78,7 +78,7 @@
 <!-- Main__skills start -->
             <section class="section main-section skills-section" id="skills">
                 <div class="title-wrapper">
-                    <h2 class="section-title">Skills</h2>
+                    <h2 class="section-title" data-i18="skills">Skills</h2>
                 </div>
                 <div class="skills-list">
                     <div class="skills-item">
@@ -116,25 +116,21 @@
 <!-- Main__portfolio start -->
             <section class="section main-section portfolio-section" id="portfolio">
                 <div class="title-wrapper">
-                    <h2 class="section-title">Portfolio</h2>
+                    <h2 class="section-title" data-i18="portfolio">Portfolio</h2>
                 </div>
                 <div class="portfolio-buttons">
-                    <button class="button-transparent inline-block"
-                        onclick="window.location.href = '#';">Winter</button>
-                    <button class="button-transparent inline-block"
-                        onclick="window.location.href = '#';">Spring</button>
-                    <button class="button-transparent inline-block"
-                        onclick="window.location.href = '#';">Summer</button>
-                    <button class="button-gold inline-block"
-                        onclick="window.location.href = '#';">Autumn</button>
+                    <button class="button-transparent inline-block portfolio-button-winter" data-season="winter">Winter</button>
+                    <button class="button-transparent inline-block portfolio-button-spring" data-season="spring">Spring</button>
+                    <button class="button-transparent inline-block portfolio-button-summer" data-season="summer">Summer</button>
+                    <button class="button-transparent inline-block portfolio-button-autumn active" data-season="autumn">Autumn</button>
                 </div>
                 <div class="portfolio-photos">
-                    <img src="assets/img/portfolio-img-1.jpg" alt="Portfolio photo 1" class="portfolio-image">
-                    <img src="assets/img/portfolio-img-2.jpg" alt="Portfolio photo 2" class="portfolio-image">
-                    <img src="assets/img/portfolio-img-3.jpg" alt="Portfolio photo 3" class="portfolio-image">
-                    <img src="assets/img/portfolio-img-4.jpg" alt="Portfolio photo 4" class="portfolio-image">
-                    <img src="assets/img/portfolio-img-5.jpg" alt="Portfolio photo 5" class="portfolio-image">
-                    <img src="assets/img/portfolio-img-6.jpg" alt="Portfolio photo 6" class="portfolio-image">
+                    <img src="assets/img/portfolio-img-1.jpg" alt="Portfolio photo 1" class="portfolio-image portfolio-photo-1">
+                    <img src="assets/img/portfolio-img-2.jpg" alt="Portfolio photo 2" class="portfolio-image portfolio-photo-2">
+                    <img src="assets/img/portfolio-img-3.jpg" alt="Portfolio photo 3" class="portfolio-image portfolio-photo-3">
+                    <img src="assets/img/portfolio-img-4.jpg" alt="Portfolio photo 4" class="portfolio-image portfolio-photo-4">
+                    <img src="assets/img/portfolio-img-5.jpg" alt="Portfolio photo 5" class="portfolio-image portfolio-photo-5">
+                    <img src="assets/img/portfolio-img-6.jpg" alt="Portfolio photo 6" class="portfolio-image portfolio-photo-6">
                 </div>
             </section>
 <!-- Main__portfolio end -->
@@ -142,7 +138,7 @@
 <!-- Main__video start -->
             <section class="section main-section video-section" id="video">
                 <div class="title-wrapper">
-                    <h2 class="section-title">Video</h2>
+                    <h2 class="section-title" data-i18="video">Video</h2>
                 </div>
                 <div class="video-player">
                     <button class="play-button" onclick="window.location.href = '#';">
@@ -155,7 +151,7 @@
 <!-- Main__price start -->
             <section class="section main-section price-section" id="price">
                 <div class="title-wrapper">
-                    <h2 class="section-title">Price</h2>
+                    <h2 class="section-title" data-i18="price">Price</h2>
                 </div>
                 <div class="price-list">
                     <div class="price-item">

@@ -184,7 +184,7 @@ html {
     color: var(--color-gold);
 }
 
-.lang-active {
+.lang-link.active {
     color: var(--color-gold);
 }
 
@@ -339,6 +339,11 @@ html {
 
 .button-transparent:hover {
     color: var(--color-white);
+}
+
+.button-transparent.active {
+    background: var(--color-gold);
+    color: var(--color-black);
 }
 
 .inline-block {
