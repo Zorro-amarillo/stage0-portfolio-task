@@ -206,12 +206,9 @@ html {
     justify-content: flex-end;
     align-items: center;
     box-sizing: border-box;
-    left: 0px;
-    top: 0px;
     gap: 30px;
     padding: 0 20px;
-    background: url('assets/img/header-bg.jpg'); TODO:
-    background-repeat: no-repeat; TODO:
+    background: url('assets/img/header-bg.jpg');
     background-position: center 0;
 }
 
