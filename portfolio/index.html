@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header start -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#">
+                <img src="assets/svg/logo.svg" alt="logo" class="logo">
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link" data-i18="skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#portfolio" class="nav-link" data-i18="portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#video" class="nav-link" data-i18="video">Video</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#price" class="nav-link" data-i18="price">Price</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contacts" class="nav-link" data-i18="contacts">Contacts</a>
+                    </li>
+                </ul>
+                <div class="nav-close">
+                    <span class="nav-close-line"></span>
+                    <span class="nav-close-line"></span>
+                </div>
+            </nav>
+            <div class="lang">
+                <a href="#" class="lang-link en-lang active" id="en" onclick="changeLang(en);">en</a>
+                <p class="lang-text">/</p>
+                <a href="#" class="lang-link ru-lang" id="ru" onclick="changeLang(ru);">ru</a>
+            </div>
+            <div class="nav-burger burger">
+                <span class="burger-line burger-line-first">
+
+                </span>
+                <span class="burger-line burger-line-second">
+
+                </span>
+                <span class="burger-line burger-line-third">
+
+                </span>
+            </div>
+        </div>
+    </header>
+<!-- Header end -->
+
+<!-- Main start -->
+    <main class="main">
+        <div class="container">
+
+<!-- Main__hero start -->
+            <section class="section hero-section" id="hero">
+                <h1 class="hero-title">Alexa Rise</h1>
+                <p class="hero-text">Save sincere emotions, romantic feelings and happy moments of life together with
+                    professional photographer Alexa Rise</p>
+                <button class="button-gold" onclick="window.location.href = '#';">Hire me</button>
+            </section>
+<!-- Main__hero end -->
+
+<!-- Main__skills start -->
+            <section class="section main-section skills-section" id="skills">
+                <div class="title-wrapper">
+                    <h2 class="section-title" data-i18="skills">Skills</h2>
+                </div>
+                <div class="skills-list">
+                    <div class="skills-item">
+                        <svg class="icon skills-icon">
+                            <use xlink:href="assets/svg/sprite.svg#camera"></use>
+                        </svg>
+                        <h3 class="skills-title">Digital photography</h3>
+                        <p class="skills-text">High-quality photos in the studio and on the nature</p>
+                    </div>
+                    <div class="skills-item">
+                        <svg class="icon skills-icon">
+                            <use xlink:href="assets/svg/sprite.svg#video"></use>
+                        </svg>
+                        <h3 class="skills-title">Video shooting</h3>
+                        <p class="skills-text">Capture your moments so that they always stay with you</p>
+                    </div>
+                    <div class="skills-item">
+                        <svg class="icon skills-icon">
+                            <use xlink:href="assets/svg/sprite.svg#retouch"></use>
+                        </svg>
+                        <h3 class="skills-title">Retouch</h3>
+                        <p class="skills-text">I strive to make photography surpass reality</p>
+                    </div>
+                    <div class="skills-item">
+                        <svg class="icon skills-icon">
+                            <use xlink:href="assets/svg/sprite.svg#mic"></use>
+                        </svg>
+                        <h3 class="skills-title">Audio</h3>
+                        <p class="skills-text">Professional sounds recording for video, advertising, portfolio</p>
+                    </div>
+                </div>
+            </section>
+<!-- Main__skills end -->
+
+<!-- Main__portfolio start -->
+            <section class="section main-section portfolio-section" id="portfolio">
+                <div class="title-wrapper">
+                    <h2 class="section-title" data-i18="portfolio">Portfolio</h2>
+                </div>
+                <div class="portfolio-buttons">
+                    <button class="button-transparent inline-block portfolio-button-winter" data-season="winter">Winter</button>
+                    <button class="button-transparent inline-block portfolio-button-spring" data-season="spring">Spring</button>
+                    <button class="button-transparent inline-block portfolio-button-summer" data-season="summer">Summer</button>
+                    <button class="button-transparent inline-block portfolio-button-autumn active" data-season="autumn">Autumn</button>
+                </div>
+                <div class="portfolio-photos">
+                    <img src="assets/img/portfolio-img-1.jpg" alt="Portfolio photo 1" class="portfolio-image portfolio-photo-1">
+                    <img src="assets/img/portfolio-img-2.jpg" alt="Portfolio photo 2" class="portfolio-image portfolio-photo-2">
+                    <img src="assets/img/portfolio-img-3.jpg" alt="Portfolio photo 3" class="portfolio-image portfolio-photo-3">
+                    <img src="assets/img/portfolio-img-4.jpg" alt="Portfolio photo 4" class="portfolio-image portfolio-photo-4">
+                    <img src="assets/img/portfolio-img-5.jpg" alt="Portfolio photo 5" class="portfolio-image portfolio-photo-5">
+                    <img src="assets/img/portfolio-img-6.jpg" alt="Portfolio photo 6" class="portfolio-image portfolio-photo-6">
+                </div>
+            </section>
+<!-- Main__portfolio end -->
+
+<!-- Main__video start -->
+            <section class="section main-section video-section" id="video">
+                <div class="title-wrapper">
+                    <h2 class="section-title" data-i18="video">Video</h2>
+                </div>
+                <div class="video-player">
+                    <button class="play-button" onclick="window.location.href = '#';">
+                        <img src="assets/svg/play.svg" alt="play" class="play-button-image">
+                    </button>
+                </div>
+            </section>
+<!-- Main__video end -->
+
+<!-- Main__price start -->
+            <section class="section main-section price-section" id="price">
+                <div class="title-wrapper">
+                    <h2 class="section-title" data-i18="price">Price</h2>
+                </div>
+                <div class="price-list">
+                    <div class="price-item">
+                        <h3 class="price-category">Standard</h3>
+                        <h4 class="price-value">500 $</h4>
+                        <ul class="price-description">
+                            <li>One location</li>
+                            <li>120 photos in color</li>
+                            <li>12 photos in retouch</li>
+                            <li>Readiness 2-3 weeks</li>
+                            <li>Make up, visage</li>
+                        </ul>
+                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order
+                            shooting</button>
+                    </div>
+                    <div class="price-item">
+                        <h3 class="price-category">Premium</h3>
+                        <h4 class="price-value">700 $</h4>
+                        <ul class="price-description">
+                            <li>One or two locations</li>
+                            <li>200 photos in color</li>
+                            <li>20 photos in retouch</li>
+                            <li>Readiness 1-2 weeks</li>
+                            <li>Make up, visage</li>
+                        </ul>
+                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order
+                            shooting</button>
+                    </div>
+                    <div class="price-item">
+                        <h3 class="price-category">Gold</h3>
+                        <h4 class="price-value">1000 $</h4>
+                        <ul class="price-description">
+                            <li>Three locations or more</li>
+                            <li>300 photos in color</li>
+                            <li>50 photos in retouch</li>
+                            <li>Readiness 1 week</li>
+                            <li>Make up, visage, hairstyle</li>
+                        </ul>
+                        <button class="button-gold button-price" onclick="window.location.href = '#';">Order
+                            shooting</button>
+                    </div>
+                </div>
+            </section>
+<!-- Main__price end -->
+
+<!-- Main__contacts start -->
+            <section class="section main-section contacts-section" id="contacts">
+                <div class="contacts-block">
+                    <h2 class="contacts-title">Contact me</h2>
+                    <form>
+                        <input type="email" placeholder="E-mail" class="text-input">
+                        <input type="tel" placeholder="Phone" class="text-input">
+                    </form>
+                    <form>
+                        <textarea placeholder="Message" class="textarea"></textarea>
+                    </form>
+                    <button class="button-gold contacts-button" onclick="window.location.href = '#';">Send message</button>
+                </div>
+            </section>
+<!-- Main__contacts end -->
+
+        </div>
+    </main>
+<!-- Main end -->
+
+<!-- Footer start -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                <p class="copyright-item">&#169;</p>
+                <p class="copyright-item">2022</p>
+                <a class="footer-link github" href="https://github.com/Zorro-amarillo" title="RS School GitHub">github</a>
+            </div>
+            <a class="footer-link rss" href="https://rs.school/js-stage0/" title="Rolling Scopes School">Rolling Scopes School</a>
+            <ul class="social-list">
+                <li>
+                    <a href="https://www.instagram.com/rollingscopes/">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#instagram"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/groups/TheRollingScopes/">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#fb"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/rollingscopes">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#twitter"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.pinterest.com">
+                        <svg class="icon social-icons">
+                            <use xlink:href="assets/svg/sprite.svg#pinterest"></use>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+<!-- Footer end -->
+
+<script src="index.js"></script>
+</body>
+
+</html>
